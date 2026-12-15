@@ -45,7 +45,13 @@ if len(files)!=5: raise ValueError(files)
 for f in sorted(files):
     counts=json.loads(f.read_bytes())['summary']['status_counts']
     print(f.name,counts)
-    if counts['valid_output']!=sum(counts.values()) or not counts['valid_output']: raise ValueError(f)
+    adapter = f.name=='adapter-evaluation.json'
+    if sum(counts.values())!=2 or counts['valid_output']!=2-int(adapter) or counts['input_unavailable']!=int(adapter):
+        raise ValueError(f)
+    if adapter:
+        outputs = json.loads(Path('adapter.json').read_bytes())['outputs']
+        if {o['query_id']:o['status'] for o in outputs}!={'q-complete':'ok','q-missing':'input_unavailable'}:
+            raise ValueError('Unexpected adapter output')
 PY
   ;;
 core)
