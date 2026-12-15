@@ -30,6 +30,8 @@ The latest manuscript release **tagged in this repository** remains [preprint 1.
 
 ## Download and reproduce
 
+[See the six cloud checks and their limits](review/). The December run used only anonymous public downloads on fresh Linux machines.
+
 Download `fungallink-data-v1.0.0.zip` from the [data release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
 
 ```sh
