@@ -2,9 +2,9 @@
 
 Compare how well methods link fungal genes to measured products using the same inputs, candidate pools and supported answers. FungalLink provides curated relationships, ranking methods and saved results that you can inspect or reproduce.
 
-**[Explore the evidence and results](https://fungallink-paper-explorer.vin-vomero-2210.chatgpt.site/)** · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
+**[Read the current drafts and reproduce the results](review/2026-12-15/)** · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
 
-By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 17 October 2026.
+By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 15 December 2026.
 
 ## What you can compare
 
@@ -20,15 +20,15 @@ All complete evaluations belong to one source-selected cohort and one conservati
 
 ## Current manuscripts and evidence
 
-The [research website](https://fungallink-paper-explorer.vin-vomero-2210.chatgpt.site/#sources) provides the 17 October research manuscript, supplementary methods, accepted evidence qualifications, and a separate Scientific Data Data Descriptor with its supplement. These are prepared manuscripts. Neither has been submitted, and no Zenodo DOI has been assigned.
+Start with the [14 December Data Descriptor](review/2026-12-15/Scientific-Data-Manuscript.pdf), [supplement](review/2026-12-15/Scientific-Data-Supplementary-Methods.pdf) and [reviewer guide](review/2026-12-15/). The guide also links the 24 October research draft, methods, qualifications and the unchanged evidence archive. These are drafts. Cite the public release URL. A reserved DOI does not identify a published deposit.
 
 On 17 October, Vin Vomero personally reviewed and accepted qualified decisions for all 30 relationships and eleven evidence annotations. The website supplies the accepted annotation package separately from the frozen data release. Query identities, biological labels, target sets, readiness counts and reported scores are unchanged. AI-assisted evidence appraisal, automated checks and same-host reruns are disclosed; author acceptance is not independent specialist validation.
 
-The latest manuscript release **tagged in this repository** remains [preprint 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2). Its [paper](manuscript/preprint-2026-10-11/Manuscript.pdf), [methods](manuscript/preprint-2026-10-11/Supplementary-Methods.pdf), [comparative results](manuscript/preprint-2026-10-11/Comparative-results.pdf) and editable sources remain available. The newer website editions do not replace those release assets or data 1.0.0. The [13 October release addendum](RELEASE-ADDENDUM.md) records earlier verification and editorial corrections; its pending-review statement predates the author acceptance above.
+The latest manuscript release **tagged in this repository** remains [preprint 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2). Its [paper](manuscript/preprint-2026-10-11/Manuscript.pdf), [methods](manuscript/preprint-2026-10-11/Supplementary-Methods.pdf), [comparative results](manuscript/preprint-2026-10-11/Comparative-results.pdf) and editable sources remain available. The later drafts do not replace those release assets or data 1.0.0. The [13 October release addendum](RELEASE-ADDENDUM.md) records earlier verification and editorial corrections; its pending-review statement predates the author acceptance above.
 
 ## Download and reproduce
 
-Download `fungallink-data-v1.0.0.zip` from the [data release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Extract it into a fresh directory, open a terminal there and run:
+Download `fungallink-data-v1.0.0.zip` from the [data release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
 
 ```sh
 python scripts/verify_public_release.py .
@@ -57,7 +57,7 @@ This command retrieves and verifies the files listed in `UPSTREAM-INPUTS.json` w
 
 ## Inspect the evidence
 
-Use the [30-row traceability index](data/manifests/relationship-traceability-v1.tsv) and [mapping guide](docs/release/mapping-traceability-v1.md) to follow a released relationship to its evidence and evaluated targets. The [readiness guide](docs/release/relationship-readiness-v1.md) separates biological support from usable method inputs. The [similarity dictionary](docs/release/similarity-independence-v1.md) describes the chemical, genomic and spectral comparisons. Read the accepted qualifications on the website alongside these base-release records.
+Use the [30-row traceability index](data/manifests/relationship-traceability-v1.tsv) and [mapping guide](docs/release/mapping-traceability-v1.md) to follow a released relationship to its evidence and evaluated targets. The [readiness guide](docs/release/relationship-readiness-v1.md) separates biological support from usable method inputs. The [similarity dictionary](docs/release/similarity-independence-v1.md) describes the chemical, genomic and spectral comparisons. Read the accepted qualifications in the [reviewer package](review/2026-12-15/) alongside these base-release records.
 
 Unknown associations are not negative labels. Supporting evidence does not necessarily establish an exact chemical structure. Family views do not create new biological query identities, and the 18 overlapping observation rosters are sensitivity checks rather than independent test sets. Chemical similarity is available for five supported structures. Model-training overlap remains incompletely known, and the fixed-tree comparison retains its composition-test failures and optimizer-recovery history.
 

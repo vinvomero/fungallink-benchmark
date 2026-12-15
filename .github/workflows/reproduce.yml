@@ -1,0 +1,39 @@
+name: Public reviewer reproduction
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        description: Run all stages or retry one in a new VM
+        options: [all, core, measurements, spectral, tree, similarity]
+        default: all
+permissions: {}
+jobs:
+  reproduce:
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: ${{ fromJSON(inputs.stage == 'all' && '["core","measurements","spectral","tree","similarity"]' || format('["{0}"]', inputs.stage)) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.5'
+          token: ''
+      - name: Fetch public reviewer files and run in an empty directory
+        shell: bash
+        env:
+          STAGE: ${{ matrix.stage }}
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d "$RUNNER_TEMP/review.XXXXXXXX")
+          cd "$work"
+          url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/review/2026-12-15"
+          echo "$url"
+          curl -q -fsSL --retry 3 "$url/SHA256SUMS" -o SHA256SUMS
+          while read -r digest name; do
+            curl -q -fsSL --retry 3 "$url/$name" -o "$name"
+          done < SHA256SUMS
+          sha256sum -c SHA256SUMS
+          bash reproduce.sh "$STAGE"

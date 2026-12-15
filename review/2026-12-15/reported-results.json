@@ -1,0 +1,214 @@
+[
+  {
+    "metrics": [
+      "Hit@1",
+      "Hit@10",
+      "Hit@100",
+      "MRR",
+      "Product recovery@10",
+      "All products@10"
+    ],
+    "rows": [
+      {
+        "method": "Global prevalence",
+        "values": {
+          "Hit@1": "0.000000",
+          "Hit@10": "0.000000",
+          "Hit@100": "0.000000",
+          "MRR": "0.001095",
+          "Product recovery@10": "0.000000",
+          "All products@10": "0.000000"
+        }
+      },
+      {
+        "method": "Uniform random (exact)",
+        "values": {
+          "Hit@1": "0.000128",
+          "Hit@10": "0.001285",
+          "Hit@100": "0.012827",
+          "MRR": "0.001206",
+          "Product recovery@10": "0.001071",
+          "All products@10": "0.000857"
+        }
+      },
+      {
+        "method": "Prevalence difference",
+        "values": {
+          "Hit@1": "0.000000",
+          "Hit@10": "0.487302",
+          "Hit@100": "1.000000",
+          "MRR": "0.132674",
+          "Product recovery@10": "0.465079",
+          "All products@10": "0.442857"
+        }
+      },
+      {
+        "method": "Raw Metcalf",
+        "values": {
+          "Hit@1": "0.050397",
+          "Hit@10": "0.853968",
+          "Hit@100": "1.000000",
+          "MRR": "0.252240",
+          "Product recovery@10": "0.753968",
+          "All products@10": "0.653968"
+        }
+      },
+      {
+        "method": "Standardized Metcalf",
+        "values": {
+          "Hit@1": "0.014286",
+          "Hit@10": "0.615079",
+          "Hit@100": "1.000000",
+          "MRR": "0.192873",
+          "Product recovery@10": "0.590079",
+          "All products@10": "0.565079"
+        }
+      }
+    ]
+  },
+  {
+    "metrics": [
+      "Hit@10",
+      "Product recovery@10",
+      "All products@10",
+      "Product recovery@100",
+      "All products@100",
+      "MRR"
+    ],
+    "rows": [
+      {
+        "method": "Global prevalence",
+        "values": {
+          "Hit@10": "0.000000",
+          "Product recovery@10": "0.000000",
+          "All products@10": "0.000000",
+          "Product recovery@100": "0.000000",
+          "All products@100": "0.000000",
+          "MRR": "0.001107"
+        }
+      },
+      {
+        "method": "Uniform random (exact)",
+        "values": {
+          "Hit@10": "0.001926",
+          "Product recovery@10": "0.001071",
+          "All products@10": "0.000643",
+          "Product recovery@100": "0.010708",
+          "All products@100": "0.006447",
+          "MRR": "0.001674"
+        }
+      },
+      {
+        "method": "Prevalence difference",
+        "values": {
+          "Hit@10": "0.487302",
+          "Product recovery@10": "0.353968",
+          "All products@10": "0.242857",
+          "Product recovery@100": "0.900000",
+          "All products@100": "0.800000",
+          "MRR": "0.132674"
+        }
+      },
+      {
+        "method": "Raw Metcalf",
+        "values": {
+          "Hit@10": "0.853968",
+          "Product recovery@10": "0.603968",
+          "All products@10": "0.453968",
+          "Product recovery@100": "0.966667",
+          "All products@100": "0.933333",
+          "MRR": "0.252240"
+        }
+      },
+      {
+        "method": "Standardized Metcalf",
+        "values": {
+          "Hit@10": "0.615079",
+          "Product recovery@10": "0.477579",
+          "All products@10": "0.365079",
+          "Product recovery@100": "0.915000",
+          "All products@100": "0.803846",
+          "MRR": "0.192873"
+        }
+      }
+    ]
+  },
+  {
+    "metrics": [
+      "Hit@10",
+      "Product recovery@10",
+      "All products@10",
+      "Product recovery@100",
+      "All products@100",
+      "MRR"
+    ],
+    "rows": [
+      {
+        "method": "Global prevalence",
+        "values": {
+          "Hit@10": "0.000000",
+          "Product recovery@10": "0.000000",
+          "All products@10": "0.000000",
+          "Product recovery@100": "0.000000",
+          "All products@100": "0.000000",
+          "MRR": "0.000985"
+        }
+      },
+      {
+        "method": "Prevalence difference",
+        "values": {
+          "Hit@10": "0.311111",
+          "Product recovery@10": "0.227778",
+          "All products@10": "0.200000",
+          "Product recovery@100": "0.550000",
+          "All products@100": "0.412319",
+          "MRR": "0.199501"
+        }
+      },
+      {
+        "method": "Raw Metcalf",
+        "values": {
+          "Hit@10": "0.494222",
+          "Product recovery@10": "0.428054",
+          "All products@10": "0.400348",
+          "Product recovery@100": "0.657274",
+          "All products@100": "0.518852",
+          "MRR": "0.255842"
+        }
+      },
+      {
+        "method": "Standardized Metcalf",
+        "values": {
+          "Hit@10": "0.528410",
+          "Product recovery@10": "0.436601",
+          "All products@10": "0.400348",
+          "Product recovery@100": "0.620715",
+          "All products@100": "0.457655",
+          "MRR": "0.264953"
+        }
+      },
+      {
+        "method": "BayesTraits directed LRT",
+        "values": {
+          "Hit@10": "0.255556",
+          "Product recovery@10": "0.213889",
+          "All products@10": "0.200000",
+          "Product recovery@100": "0.782353",
+          "All products@100": "0.729412",
+          "MRR": "0.075740"
+        }
+      },
+      {
+        "method": "Uniform random (exact)",
+        "values": {
+          "Hit@10": "0.001926",
+          "Product recovery@10": "0.001071",
+          "All products@10": "0.000643",
+          "Product recovery@100": "0.010708",
+          "All products@100": "0.006447",
+          "MRR": "0.001674"
+        }
+      }
+    ]
+  }
+]

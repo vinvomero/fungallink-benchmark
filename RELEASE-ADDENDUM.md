@@ -1,5 +1,7 @@
 # Release documentation addendum, updated 13 October 2026
 
+**Historical record.** See the [current drafts, evidence qualifications and reviewer instructions](review/2026-12-15/). The author accepted qualified decisions on 17 October.
+
 The version 1.0.0 data ZIP remains unchanged. It was anonymously downloaded, all 554 payload hashes passed, and the primary-roster numerical checks passed for all three complete-evaluation tracks. Three upstream dependencies were freshly downloaded and matched their recorded hashes. These checks do not reproduce native fitting, model inference or biological adjudication.
 
 The current LaTeX manuscript and supplements are in `manuscript/preprint-2026-10-11/` and in the separate preprint ZIP attached to [preprint release 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2). The data ZIP contains historical provenance and claim records; the current claim-evidence table in this repository supersedes their editorial wording where identified below. No scientific input, label, ranking or numerical result changed.

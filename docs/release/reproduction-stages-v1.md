@@ -1,6 +1,6 @@
 # Reproduction stages and task exposure, version 1
 
-Updated 13 October 2026 for public data 1.0.0 and preprint 1.0.2. This live guide supersedes archive-era private/download-pending access statements. The frozen ZIP and numerical inputs/results are unchanged. The journal revision is unpublished. See the [release addendum](../../RELEASE-ADDENDUM.md) for version and code identities.
+Updated 15 December 2026 for public data 1.0.0 and preprint 1.0.2. This live guide supersedes archive-era private/download-pending access statements. The frozen ZIP and numerical inputs/results are unchanged. The [current manuscripts and executable checks](../../review/2026-12-15/) are available as drafts. See the [release addendum](../../RELEASE-ADDENDUM.md) for version and code identities.
 
 This guide covers saved numerical reproduction for 11 relationships completely evaluated for the declared co-occurrence workflows and two partial diagnostics. Seventeen admitted FAC/HEx relationships lack usable expression-screen inputs and have no advertised ranking workflow. Biological admission does not imply that a method can run.
 
@@ -20,10 +20,10 @@ The first command covers nine relationships across five query views. The extensi
 
 The seven complete query views share one conservative source-selected analysis group, `caesar2023:source-selected-set-v1`. This grouping does not assert that they are one biological pathway. Keep the two family extensions separate from the five-query summary. In particular, the acetylaszonalenin ledger query is the named reference core; `source:DMAT_34` is its separate evaluated family view. The [8 October correction](../../protocol/decisions/2026-10-08-acetylaszonalenin-family-source-correction.md) governs that distinction. Emericellamide uses the separate `source:HRPKS_71` evaluation view.
 
-For either partial diagnostic, restore the spectral archive (`data/processed/spectral-release-candidate-v1-2026-10-11/fungallink-spectral-private-candidate-v1.zip` inside the [data 1.0.0 ZIP](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)), including its `workspace/` hierarchy. Restore the hash-pinned table using the [existing retrieval recipe](npclassscore-dependency-route-2026-10-11.md), then use the documented command:
+For either partial diagnostic, restore the spectral archive (`data/processed/spectral-release-candidate-v1-2026-10-11/fungallink-spectral-private-candidate-v1.zip` inside the [data 1.0.0 ZIP](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)), in an empty directory. The extracted root contains data and scripts directly. Use that root as the restored workspace. Restore the hash-pinned table using the [existing retrieval recipe](npclassscore-dependency-route-2026-10-11.md), then use the documented command:
 
 ```text
-python -I scripts/verify_saved_spectral_diagnostics.py --root <restored-workspace>
+python -I scripts/verify_saved_spectral_diagnostics.py --root .
 ```
 
 Run from the restored workspace where `scripts/` resides; replace `<restored-workspace>` with its path. This single verifier checks both diagnostics. They remain separate results:

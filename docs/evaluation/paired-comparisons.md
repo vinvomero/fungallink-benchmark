@@ -1,12 +1,44 @@
-# Paired method comparisons
+# Compare your rankings with FungalLink
 
-`scripts/compare_rankings.py` evaluates two raw run envelopes against the same benchmark and reports method A minus method B. It calls the public `evaluate` function for both runs. Saved summary reports aren't accepted as inputs. Candidate-universe and track mismatches fail through the evaluator's existing validation.
+Use the same five gene families, 9,339 candidate signals per family and nine supported products for both methods. The example compares two saved rankings. Once you can reproduce it, replace the first file with yours.
 
-```powershell
-python scripts/compare_rankings.py --benchmark benchmark.json --run-a method-a.json --run-b method-b.json --output comparison.json
+## Check the example
+
+Extract [fungallink-data-v1.0.0.zip](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0) into an empty directory. Run these commands there with Python 3.11 or later. The inner ZIP still has its original filename.
+
+```sh
+python scripts/verify_public_release.py .
+python -m zipfile -e data/processed/core-numerical-candidate-v1-2026-10-11/fungallink-core-numerical-private-v1.zip core
+cd core/expanded
+python ../../scripts/compare_rankings.py --benchmark benchmark.json --run-a expected/draft_all_source_observations--prevalence_difference--rankings.json --run-b expected/draft_all_source_observations--global_prevalence--rankings.json --output comparison.json
 ```
 
-The Python API is `compare(benchmark, run_a, run_b, cutoffs=(1, 10, 100), predeclared_subset=None)`. Inputs use the evaluator's existing benchmark and run schemas. Neither input is changed. The CLI uses default cutoffs and writes a complete JSON report through a temporary file in the destination directory, then replaces the destination.
+The verifier should report 554 files and no failures. In `comparison.json`, check `evaluations.a.summary.status_counts` and the corresponding entry for `b` first. Both should show five valid outputs. **A file can be written even when a ranking is invalid.** Check the reason for each missing result before interpreting a zero.
+
+| Top ten, averaged across the five queries | A · prevalence difference | B · global prevalence |
+|---|---:|---:|
+| Found at least one supported product (`metrics.hit@10`) | 48.73% | 0% |
+| Found every supported product (`metrics.all_products@10`) | 24.29% | 0% |
+
+Read the **top-level** `metrics` object. For example, `metrics["hit@10"].a`, `.b` and `.difference` are the two scores and A minus B. For all products use `metrics["all_products@10"]` with the same three fields. These totals keep all five queries, even when one method skips a query. Scores under `conditional` describe only the queries that method scored.
+
+Values are fractions. Ties get the average credit across all orders within the tie. One study group supports this comparison, so there is no across-group confidence interval.
+
+## Use your own scores
+
+1. Give your method only `inputs.json` from `core/expanded` for this example. Keep the answers in `benchmark.json` and the saved outputs in `expected/` separate. The primary roster uses all 105 observations.
+2. Write `my-run.json` in this folder using the [run format](ranking-evaluator.md). Supply one score per candidate for each completed query. Preserve ties and record the method version, score direction and any prior exposure to the answers. Declare abstentions or failures explicitly.
+3. Run the comparison below. The same baseline and nine answers stay fixed. Choose a fresh output name if you want to keep an earlier report.
+
+```sh
+python ../../scripts/compare_rankings.py --benchmark benchmark.json --run-a my-run.json --run-b expected/draft_all_source_observations--global_prevalence--rankings.json --output my-comparison.json
+```
+
+Report both coverage and the change in retrieval. Unknown links remain unlabeled. Keep the two single-family extensions separate.
+
+**Record the answer file with the score.** The older six-product file shares the same track and candidate IDs. For the exact same A rankings it gives 44.29% for every product in the top ten. That difference comes entirely from changing the answers.
+
+## How the comparison works
 
 The primary comparison includes every benchmark query. Abstention, unavailable inputs, execution failures and invalid outputs receive zero end-to-end retrieval credit, with their status counts retained separately inside `evaluations`. Zero credit describes workflow delivery; it doesn't turn unknown candidates into biological negatives.
 
