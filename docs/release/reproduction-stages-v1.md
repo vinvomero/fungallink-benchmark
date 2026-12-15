@@ -26,7 +26,7 @@ For either partial diagnostic, restore the spectral archive (`data/processed/spe
 python -I scripts/verify_saved_spectral_diagnostics.py --root .
 ```
 
-Run from the restored workspace where `scripts/` resides; replace `<restored-workspace>` with its path. This single verifier checks both diagnostics. They remain separate results:
+Run from the extracted root containing scripts and data. The [cloud recipe](../../review/2026-12-15/reproduce.sh) shows where to copy the table. This single verifier checks both diagnostics. They remain separate results:
 
 | Diagnostic | Scored / full pool | Scored-only target rank interval | Full-pool conservative interval |
 |---|---:|---:|---:|

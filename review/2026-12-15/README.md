@@ -34,6 +34,7 @@ To run another stage, repeat the block in a fresh folder and replace `core` on t
 
 | Stage | What to check |
 | --- | --- |
+| `software` | Verify 31 software files, run the bundled test suite and exercise all four synthetic baselines, their comparison and the class adapter. The nested software README reflects an earlier snapshot. Use the current coverage and licenses in the top-level README. |
 | `core` | Worked example, 30-row index, score check, then 72 exact ranking and evaluation pairs per track across three tracks. A separate calculation checks 60 cells against the rankings and exact uniform expectation, plus 36 by aggregating the archived 66-observation query rows. The paired example requires five valid outputs for each method. |
 | `measurements` | Install openpyxl 3.1.5 and check the publisher workbook against 326 headers, 980,595 detection values and the R08 cells. Historical sample assignments are supplied. |
 | `spectral` | Retrieve the pinned upstream assets. Check 380 scored and 967 unavailable candidates from saved predicted classes. |

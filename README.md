@@ -4,6 +4,8 @@ Compare how well methods link fungal genes to measured products using the same i
 
 **[Read the current drafts and reproduce the results](review/2026-12-15/)** · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
 
+[Explore the interactive figures and evidence](https://fungallink-paper-explorer.vin-vomero-2210.chatgpt.site/)
+
 By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 15 December 2026.
 
 ## What you can compare

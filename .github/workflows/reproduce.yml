@@ -5,7 +5,7 @@ on:
       stage:
         type: choice
         description: Run all stages or retry one in a new VM
-        options: [all, core, measurements, spectral, tree, similarity]
+        options: [all, software, core, measurements, spectral, tree, similarity]
         default: all
 permissions: {}
 jobs:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        stage: ${{ fromJSON(inputs.stage == 'all' && '["core","measurements","spectral","tree","similarity"]' || format('["{0}"]', inputs.stage)) }}
+        stage: ${{ fromJSON(inputs.stage == 'all' && '["software","core","measurements","spectral","tree","similarity"]' || format('["{0}"]', inputs.stage)) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:

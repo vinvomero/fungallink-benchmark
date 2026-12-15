@@ -14,6 +14,40 @@ mkdir base
 python -m zipfile -e "$data" base
 python base/scripts/verify_public_release.py base
 case "$1" in
+software)
+  python -m zipfile -e base/data/processed/release-review-candidate-*/*.zip software
+  cd software
+  python -S - <<'PY'
+import hashlib, json
+from pathlib import Path
+rows = json.loads(Path('MANIFEST.json').read_bytes())['files']
+if len(rows)!=31 or {r['path'] for r in rows} != {p.as_posix() for p in Path('.').rglob('*') if p.is_file() and p.name!='MANIFEST.json'}:
+    raise ValueError('Software membership differs')
+for r in rows:
+    b = Path(r['path']).read_bytes()
+    if len(b)!=r['size_bytes'] or hashlib.sha256(b).hexdigest()!=r['sha256']:
+        raise ValueError(r['path'])
+print('All 31 software payloads matched')
+PY
+  python -S -m unittest discover -s tests -p "test_*.py" -v
+  for method in global_prevalence prevalence_difference metcalf_raw metcalf_standardized; do
+    python -S -m scripts.run_baselines --inputs tests/fixtures/baselines/inputs.json --method "$method" --run-id "synthetic-$method" --output "$method.json"
+    python -S -m scripts.evaluate_rankings --benchmark tests/fixtures/baselines/benchmark.json --run "$method.json" --output "$method-evaluation.json"
+  done
+  python -S -m scripts.compare_rankings --benchmark tests/fixtures/baselines/benchmark.json --run-a metcalf_raw.json --run-b global_prevalence.json --output comparison.json
+  python -S -m examples.npclassscore_adapter --inputs tests/fixtures/npclassscore/adapter-inputs.json --metcalf-run tests/fixtures/npclassscore/metcalf-run.json --class-table tests/fixtures/npclassscore/class-table.tsv --run-id synthetic-adapter --output adapter.json
+  python -S -m scripts.evaluate_rankings --benchmark tests/fixtures/npclassscore/benchmark.json --run adapter.json --output adapter-evaluation.json
+  python -S - <<'PY'
+import json
+from pathlib import Path
+files=list(Path('.').glob('*-evaluation.json'))
+if len(files)!=5: raise ValueError(files)
+for f in sorted(files):
+    counts=json.loads(f.read_bytes())['summary']['status_counts']
+    print(f.name,counts)
+    if counts['valid_output']!=sum(counts.values()) or not counts['valid_output']: raise ValueError(f)
+PY
+  ;;
 core)
   python -m zipfile -e FungalLink-review-tools.zip .
   python -I -B check_example.py
@@ -101,5 +135,5 @@ for f in sorted(old.glob('*.tsv')):
 if changed or not list(old.glob('*.tsv')): raise ValueError(changed)
 PY
   ;;
-*) echo 'Choose core, measurements, spectral, tree or similarity' >&2; exit 2;;
+*) echo 'Choose software, core, measurements, spectral, tree or similarity' >&2; exit 2;;
 esac
