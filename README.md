@@ -1,6 +1,6 @@
 # FungalLink
 
-FungalLink is a benchmark for comparing methods that link fungal genes to measured metabolites. If your lab can check ten signals per gene family, which method puts more supported products on the list? Compare your method with the supplied baselines using the same fungal samples, 9,339 candidate signals and scoring rules.
+FungalLink is a benchmark for comparing methods that link fungal genes to measured metabolites. If your lab can check ten signals per gene-cluster family, which method puts more supported products on the list? Compare your method with the supplied baselines using the same fungal samples, 9,339 candidate signals and scoring rules.
 
 **[Research paper with supplements](https://fungallink.bio/sources/FungalLink-Research-Paper-with-Supplements.pdf)** · [Data Descriptor with supplement](https://fungallink.bio/sources/FungalLink-Data-Descriptor-with-Supplement.pdf)
 
