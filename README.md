@@ -40,6 +40,8 @@ Look for five valid outputs in `example-result.json`. For NRPS_66, the two suppo
 
 ### Reproduce the original data release
 
+The [release map](docs/release/release-map-v1.md) lists the contents of each download. If a link in an October snapshot or a nested archive leads to a missing file, use the [archive link guide](docs/release/archive-links.md). It points to the public copies and identifies material omitted from the release.
+
 Download [fungallink-data-v1.0.0.zip](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
 
 ```sh

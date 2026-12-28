@@ -7,7 +7,7 @@ Produce a reusable benchmark for comparing methods that link fungal biosynthetic
 
 The main question is practical: given the same query and candidate molecules, how well does each method recover supported products, and how much of the benchmark can it evaluate? Generalization to unseen pathways is an optional track. It is not a condition for completing the benchmark.
 
-The project remains in the private [vinvomero/fungallinkv2 repository](https://github.com/vinvomero/fungallinkv2) during development. Public release, preprint posting, external correspondence, journal submission, and expenditure beyond an agreed budget require explicit authorization at the relevant checkpoint. Preparation proceeds before those checkpoints.
+Development took place in a private repository. Readers can find the published materials in the [public FungalLink repository](../../README.md). Public release, preprint posting, external correspondence, journal submission, and expenditure beyond an agreed budget require explicit authorization at the relevant checkpoint. Preparation proceeds before those checkpoints.
 
 This plan assumes public data reuse, no new wet-lab work, one primary researcher, and access to scientific review and a separate rerun. Assign the named people during Phase 1. Automated review does not substitute for biological or chemical adjudication. If outside reviewers are unavailable, document researcher-led review and a separate clean-environment rerun honestly; do not claim independent validation. Lack of an outside reviewer need not stop acquisition, implementation, or drafting.
 
@@ -227,4 +227,4 @@ The first checkpoint should answer what data have been retrieved, what the three
 
 ## User amendment, 9 October 2026
 
-The user adopted a version 1 target of 30 admitted relationships. Stop admission expansion at 30; preserve all evidence eligibility rules and keep evaluated coverage and independent query/group counts separate. This is an operational target, not a publication minimum or a requirement for 30 pathways. See [decision](../../protocol/decisions/2026-10-09-thirty-linkage-target.md). The earlier proposed time cap and evaluated-coverage targets were not separately adopted.
+The user adopted a version 1 target of 30 admitted relationships. Stop admission expansion at 30; preserve all evidence eligibility rules and keep evaluated coverage and independent query/group counts separate. This is an operational target, not a publication minimum or a requirement for 30 pathways. The [public readiness guide](../release/relationship-readiness-v1.md) reports the final counts. The earlier proposed time cap and evaluated-coverage targets were not separately adopted.

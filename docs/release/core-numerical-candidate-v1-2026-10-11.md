@@ -1,6 +1,8 @@
 # Executable private core candidate
 
-The [archive](../../data/processed/core-numerical-candidate-v1-2026-10-11/fungallink-core-numerical-private-v1.zip) reproduces the deterministic numerical stages for all 11 completely evaluated relationships. It includes the expanded five-query comparison and the two separately reported family-view extensions. All 216 method/roster combinations reproduced their complete rankings and evaluation objects exactly after extraction into a separate directory.
+Download the [benchmark data ZIP v1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip) and extract `data/processed/core-numerical-candidate-v1-2026-10-11/fungallink-core-numerical-private-v1.zip`.
+
+The archive reproduces the deterministic numerical stages for all 11 completely evaluated relationships. It includes the expanded five-query comparison and the two separately reported family-view extensions. All 216 method/roster combinations reproduced their complete rankings and evaluation objects exactly after extraction into a separate directory.
 
 Each comparison supplies 18 frozen rosters, four deterministic workflows, gold labels, numerical inputs, frozen code and expected outputs. The package preserves selected source bytes and maps their original paths in `MANIFEST.json`. Expanded gold uses the original unchanged five-query rankings. No frozen source was modified.
 

@@ -1,6 +1,8 @@
 # Private spectral candidate, version 1
 
-The [archive](../../data/processed/spectral-release-candidate-v1-2026-10-11/fungallink-spectral-private-candidate-v1.zip) is built and verified. It contains 77 proposed inventory files, 14 supporting source files, a current-status README and an external-dependency map. The 93 payload hashes are recorded inside the archive. SHA256: `15e0f109e618df4a1645e1e2c4649a277e5bae9d954c4443a91c7aae5c549857`; size: 588,884 bytes.
+Download the [benchmark data ZIP v1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip) and extract `data/processed/spectral-release-candidate-v1-2026-10-11/fungallink-spectral-private-candidate-v1.zip`.
+
+The archive is built and verified. It contains 77 proposed inventory files, 14 supporting source files, a current-status README and an external-dependency map. The 93 payload hashes are recorded inside the archive. SHA256: `15e0f109e618df4a1645e1e2c4649a277e5bae9d954c4443a91c7aae5c549857`; size: 588,884 bytes.
 
 The wrapper distinguishes current admissions from historical candidate-only and not-ready fields. Frozen files retain their original bytes. The pinned class table remains an external dependency, with its retrieval recipe included. Predictor weights, raw acquisitions and original environments are outside this candidate. Original-contribution licensing and public release remain owner decisions. No publication occurred.
 

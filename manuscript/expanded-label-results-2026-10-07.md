@@ -1,10 +1,12 @@
 # Expanded positive-set analysis
 
-Public documentation copy prepared 13 October 2026 from the retained dated report. Its numerical tables and historical analysis below are unchanged. Dated inventory totals and private-candidate status describe the original analysis, not the current release.
+This copy of the October report, prepared on 13 October 2026, preserves the original analysis and counts. For the full comparison, read the [27 December papers v1.0.3](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.3). Both papers are public drafts. Neither has been peer reviewed.
 
-Current scope is [data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0) and [preprint 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2): 30 relationships across 16 biological query identities, with 11 complete for the declared co-occurrence workflows, two partial diagnostics and 17 missing analytical inputs. The journal revision is an unpublished candidate. Accountable human scientific review remains pending.
+The [benchmark data v1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0) cover 30 relationships across 16 biological query identities. Eleven have complete inputs for the declared co-occurrence workflows, two have partial diagnostics and 17 lack the required inputs.
 
-For public replay, use the data ZIP and [current reproduction guide](../docs/release/reproduction-stages-v1.md). Frozen component archives retain historical filenames. Commands below record the original construction/verification route; use the packaged public replay for reproduction. Original author workbooks and correspondence are excluded. Historical integration-check filenames refer to private editorial records, not public prerequisites.
+On 17 October, Vin Vomero reviewed the AI-assisted assessments of all 30 links. For the qualifications he adopted, see `relationship-readiness.tsv` and `corrections.tsv` in the [evidence annotations v1.0.0](../review/2026-12-27/fungallink-evidence-annotations-v1.0.0.zip). These tables update the earlier evidence and review text. The rankings are unchanged. Independent specialist review remains open.
+
+Use the [reproduction guide](../docs/release/reproduction-stages-v1.md) with the data ZIP. The commands below describe how the original analysis was built and checked. References to private preparation files and workbooks reflect that history. You can replay the saved numerical results without them.
 
 ## Historical report
 

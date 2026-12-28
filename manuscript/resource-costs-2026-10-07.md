@@ -45,6 +45,6 @@ The native tree smoke used six synthetic taxa, one marker and 500 sites. MAFFT 7
 
 No full-run projection is supplied: the completed subset does not establish the cost of the outstanding marker jobs, alignment, tree search or comparator. Monetary cost, electricity, environment setup, failed attempts and human review time were not measured for this table. The older [resource ledger](../planning/resource-estimate.tsv) separately records retrieval attempts, deposit-listing byte totals and a transfer scenario; those entries are not an end-to-end execution measurement and were not added to these times.
 
-The TSV preserves receipt paths, software, units and scope for each row. Section S11 of [Supplementary Methods](Supplementary-Methods.md) links these two artifacts as the resource-cost supplement; no method score or existing results table was changed.
+The TSV preserves receipt paths, software, units and scope for each row. Section S9 of the [October Supplementary Methods](preprint-2026-10-11/Supplementary-Methods.md) links to both files. Method scores and results tables stayed the same.
 
 <!-- Requested authoring route: gpt-6-astra / medium. Actual serving receipt unavailable. Humanizer applied. -->
