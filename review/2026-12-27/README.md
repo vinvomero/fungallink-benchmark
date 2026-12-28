@@ -15,4 +15,4 @@ Open `example-result.json`. Look for five valid outputs. For family NRPS_66, sig
 
 The tools README explains how to check the rankings, ties, omitted observations and evidence. The second command checks 261,492 saved scores. Replaying those results cannot establish which untested predictions are biologically correct.
 
-[Compare your own method](https://fungallink.bio/#test-method) · [Papers](../../manuscript/2026-12-27/) · [Checksums](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.3/SHA256SUMS.txt) · [Earlier cloud checks](../README.md#what-reproduced-on-15-december-2026)
+[Compare your own method](https://fungallink.bio/#test-method) · [Papers](../../manuscript/2026-12-27/) · [Checksums](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.3/SHA256SUMS.txt)

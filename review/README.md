@@ -2,9 +2,10 @@
 
 Start with the [27 December worked example](2026-12-27/). It uses the same verification tools as [FungalLink.bio](https://fungallink.bio/#test-method) and the [current papers](../manuscript/).
 
-## Historical checks
+<details>
+<summary>Archived verification results from 15 December 2026</summary>
 
-The [15 December snapshot](2026-12-15/) preserves the earlier papers, scripts and checksums used for the six jobs below. Use it to repeat those runs. The snapshot predates the December 27 papers.
+The [15 December snapshot](2026-12-15/) preserves the earlier papers, scripts and checksums used for the six jobs below. Use it to repeat those runs. These checks predate the v1.0.3 manuscripts.
 
 ## What reproduced on 15 December 2026
 
@@ -32,3 +33,5 @@ The [first standalone software job](https://github.com/vinvomero/fungallink-benc
 This is an AI-assisted computational reproduction on separate infrastructure. The assistant preparing the instructions also launched the jobs. An independent research team has yet to review the work. Historical “same-host” language printed by the archived programs describes their original use.
 
 The jobs did not independently adjudicate biological links, recover private correspondence, repeat acquisition or raw signal processing, rerun classifier inference or fit native phylogenetic models. Agreement cannot establish performance on unseen pathways. The seven complete query views share one conservative analysis group.
+
+</details>

@@ -4,11 +4,11 @@ FungalLink is a benchmark for comparing methods that link fungal genes to measur
 
 **[Research paper with supplements](https://fungallink.bio/sources/FungalLink-Research-Paper-with-Supplements.pdf)** · [Data Descriptor with supplement](https://fungallink.bio/sources/FungalLink-Data-Descriptor-with-Supplement.pdf)
 
-[Explore the results and evidence](https://fungallink.bio/) · [Test a new method](https://fungallink.bio/#test-method) · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
+[Explore the results and evidence](https://fungallink.bio/) · [Test a new method](https://fungallink.bio/#test-method) · [Download benchmark data and code (v1.0.0, ZIP)](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip)
 
 **27 December 2026 · Public drafts · Not peer reviewed**
 
-[GitHub release v1.0.3](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.3) · [All seven PDFs](manuscript/) · [Verification guide](review/2026-12-27/)
+[Manuscript release v1.0.3](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.3) · [All seven PDFs](manuscript/2026-12-27/) · [Verification guide](review/2026-12-27/)
 
 By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 27 December 2026.
 
@@ -26,15 +26,9 @@ All complete evaluations belong to one source-selected cohort and one conservati
 
 ## Current manuscripts and evidence
 
-Both papers are drafts dated 27 December 2026. Neither has been peer reviewed. The research paper compares methods. The Data Descriptor explains how to run your own comparison on the same five gene-cluster families. Both use the same data and rankings.
+The papers and supplements are public drafts from 27 December 2026 (v1.0.3). Neither paper has been peer reviewed. The benchmark data and evidence annotations each remain at v1.0.0. The research paper compares methods. The Data Descriptor explains how to run your own comparison on the same five gene-cluster families. Both use the same data and rankings.
 
 On 17 October, Vin Vomero reviewed and accepted the AI-assisted assessments of all 30 relationships and eleven evidence annotations. A later workbook check found a sample discrepancy for pestalamide A (R08). The discrepancy remains unresolved. The benchmark retains the original assignment and scores. Independent specialist review remains open.
-
-### Earlier editions
-
-The [October preprint v1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2) and [its source files](manuscript/preprint-2026-10-11/) preserve the earlier manuscript. The [December 15 reproduction record](review/2026-12-15/) uses earlier papers and tools. The [October addendum](RELEASE-ADDENDUM.md) records corrections to the original release. Use [the December 27 papers](manuscript/2026-12-27/) for the current interpretation.
-
-The manuscript release is v1.0.3. The benchmark data and evidence annotations each retain their original version, 1.0.0.
 
 ## Download and reproduce
 
@@ -44,11 +38,9 @@ Extract the [review tools](https://fungallink.bio/sources/FungalLink-review-tool
 
 Look for five valid outputs in `example-result.json`. For NRPS_66, the two supported targets occupy ranks 2–4 and 93–104. The tools README shows how to repeat the checks with one observation omitted at a time.
 
-The [six earlier cloud checks](review/#what-reproduced-on-15-december-2026) used anonymous downloads on fresh Linux machines on 15 December.
-
 ### Reproduce the original data release
 
-Download `fungallink-data-v1.0.0.zip` from the [data release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
+Download [fungallink-data-v1.0.0.zip](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
 
 ```sh
 python scripts/verify_public_release.py .
@@ -91,6 +83,6 @@ The author thanks Lindsay K. Caesar for generously answering questions by email,
 
 Original code is licensed under Apache-2.0; original curation, results and documentation under CC BY 4.0. Third-party materials retain their own terms and attribution. See [license scope](docs/release/licenses/SCOPE.md) and [third-party notices](THIRD-PARTY-NOTICE.md).
 
-Cite Vin Vomero (2026), *FungalLink*, data version 1.0.0, with its [release URL](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Cite the manuscript edition you used separately, including its version or date. No DOI, bioRxiv posting or journal acceptance is claimed.
+Cite Vin Vomero (2026), *FungalLink*, data version 1.0.0, with its [release URL](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Cite the paper you used separately. Both December 27 papers are part of the [v1.0.3 manuscript release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.3). No DOI, bioRxiv posting or journal acceptance is claimed.
 
 The published code baseline is commit [1533306af78701f66f5d35295d47f2010c085d71](https://github.com/vinvomero/fungallink-benchmark/tree/1533306af78701f66f5d35295d47f2010c085d71). Later documentation edits do not change that identity or the frozen data archive.
