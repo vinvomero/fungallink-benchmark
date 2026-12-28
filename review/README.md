@@ -1,4 +1,12 @@
-# What reproduced on 15 December 2026
+# Verify FungalLink
+
+Start with the [27 December worked example](2026-12-27/). It uses the same verification tools as [FungalLink.bio](https://fungallink.bio/#test-method) and the [current papers](../manuscript/).
+
+## Historical checks
+
+The [15 December snapshot](2026-12-15/) preserves the earlier papers, scripts and checksums used for the six jobs below. Use it to repeat those runs. The snapshot predates the December 27 papers.
+
+## What reproduced on 15 December 2026
 
 All six checks passed on clean GitHub-hosted Ubuntu 24.04 virtual machines. You can [repeat them from public downloads](2026-12-15/) without a GitHub account. No runner checked out a repository or used a private project file. Each job verified the data ZIP and all 554 payload files before running its check. The public workflow had no repository permissions. The checks used the same public inputs and commands available to a reviewer.
 

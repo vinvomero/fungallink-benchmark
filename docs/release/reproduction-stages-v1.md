@@ -1,6 +1,6 @@
 # Reproduction stages and task exposure, version 1
 
-Updated 15 December 2026 for public data 1.0.0 and preprint 1.0.2. This live guide supersedes archive-era private/download-pending access statements. The frozen ZIP and numerical inputs/results are unchanged. The [current manuscripts and executable checks](../../review/2026-12-15/) are available as drafts. See the [release addendum](../../RELEASE-ADDENDUM.md) for version and code identities.
+Use the [27 December papers](../../manuscript/) and [verification guide](../../review/2026-12-27/) for manuscript release v1.0.3. The frozen data 1.0.0 archive and its numerical inputs and results are unchanged. The [December 15 records](../../review/2026-12-15/) document earlier cloud checks. See the [release addendum](../../RELEASE-ADDENDUM.md) for the original release and code identities.
 
 This guide covers saved numerical reproduction for 11 relationships completely evaluated for the declared co-occurrence workflows and two partial diagnostics. Seventeen admitted FAC/HEx relationships lack usable expression-screen inputs and have no advertised ranking workflow. Biological admission does not imply that a method can run.
 

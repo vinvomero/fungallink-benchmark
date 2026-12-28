@@ -1,10 +1,14 @@
 # FungalLink
 
-Compare how well methods link fungal genes to measured products using the same inputs, candidate pools and supported answers. FungalLink provides curated relationships, ranking methods and saved results that you can inspect or reproduce.
+FungalLink is a benchmark for comparing methods that link fungal genes to measured metabolites. If your lab can check ten signals per gene family, which method puts more supported products on the list? Compare your method with the supplied baselines using the same fungal samples, 9,339 candidate signals and scoring rules.
 
 **[Research paper with supplements](https://fungallink.bio/sources/FungalLink-Research-Paper-with-Supplements.pdf)** · [Data Descriptor with supplement](https://fungallink.bio/sources/FungalLink-Data-Descriptor-with-Supplement.pdf)
 
 [Explore the results and evidence](https://fungallink.bio/) · [Test a new method](https://fungallink.bio/#test-method) · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
+
+**27 December 2026 · Public drafts · Not peer reviewed**
+
+[GitHub release v1.0.3](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.3) · [All seven PDFs](manuscript/) · [Verification guide](review/2026-12-27/)
 
 By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 27 December 2026.
 
@@ -26,7 +30,11 @@ Both papers are drafts dated 27 December 2026. Neither has been peer reviewed. T
 
 On 17 October, Vin Vomero reviewed and accepted the AI-assisted assessments of all 30 relationships and eleven evidence annotations. A later workbook check found a sample discrepancy for pestalamide A (R08). The discrepancy remains unresolved. The benchmark retains the original assignment and scores. Independent specialist review remains open.
 
-The latest manuscript release **tagged in this repository** remains [preprint 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2). Its [paper](manuscript/preprint-2026-10-11/Manuscript.pdf), [methods](manuscript/preprint-2026-10-11/Supplementary-Methods.pdf), [comparative results](manuscript/preprint-2026-10-11/Comparative-results.pdf) and editable sources remain available. The later drafts do not replace those release assets or data 1.0.0. The [13 October release addendum](RELEASE-ADDENDUM.md) records earlier verification and editorial corrections; its pending-review statement predates the author acceptance above.
+### Earlier editions
+
+The [October preprint v1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2) and [its source files](manuscript/preprint-2026-10-11/) preserve the earlier manuscript. The [December 15 reproduction record](review/2026-12-15/) uses earlier papers and tools. The [October addendum](RELEASE-ADDENDUM.md) records corrections to the original release. Use [the December 27 papers](manuscript/2026-12-27/) for the current interpretation.
+
+The manuscript release is v1.0.3. The benchmark data and evidence annotations each retain their original version, 1.0.0.
 
 ## Download and reproduce
 
@@ -36,7 +44,7 @@ Extract the [review tools](https://fungallink.bio/sources/FungalLink-review-tool
 
 Look for five valid outputs in `example-result.json`. For NRPS_66, the two supported targets occupy ranks 2–4 and 93–104. The tools README shows how to repeat the checks with one observation omitted at a time.
 
-The [15 December guide](review/2026-12-15/) links to the 24 October research draft and 14 December Data Descriptor. The [six cloud checks](review/) used anonymous downloads on fresh Linux machines on 15 December.
+The [six earlier cloud checks](review/#what-reproduced-on-15-december-2026) used anonymous downloads on fresh Linux machines on 15 December.
 
 ### Reproduce the original data release
 

@@ -1,0 +1,9 @@
+b6fc9cb8698ce32c3b63a30bf03439805abd4e3f81fa0a5d43b4685cbcefea57  ../../manuscript/2026-12-27/Evidence-Qualifications.pdf
+dae86b58d8420c7cba7886194040b8ac6666d65eb5ad72a84b728300718e30af  ../../manuscript/2026-12-27/FungalLink-Data-Descriptor-with-Supplement.pdf
+154acf4a905c5e159e89e37611409921c8c2a4679efe01f4f81ba1e4eb82c203  ../../manuscript/2026-12-27/FungalLink-Research-Paper-with-Supplements.pdf
+5e03ae978654394e5000c703d2ac3ee573b18575cbe3d18673a0281a3c324f6b  FungalLink-review-tools.zip
+8bfe0599df48311979a4fd30e0409a4b036e77c6c98e0b5bc4bbf8fe967075f2  ../../manuscript/2026-12-27/Manuscript.pdf
+0cde0e8a00bf4f30eca94715b6d802707ca15b0779ef0148d16bff4523486384  ../../manuscript/2026-12-27/Scientific-Data-Manuscript.pdf
+9ae859c89526f7d95f5802a60de4f334217fc80cb2a9cf3f0559f4e1af3a4541  ../../manuscript/2026-12-27/Scientific-Data-Supplementary-Methods.pdf
+f1cea23417432a6756cac2f54b2435823c611bd1824725269293974bf289babb  ../../manuscript/2026-12-27/Supplementary-Methods.pdf
+91416cd158a0392f8865c712e314bcdb0bc3cfa3a84bec3d82746859e6a03085  fungallink-evidence-annotations-v1.0.0.zip
