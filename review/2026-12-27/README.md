@@ -1,6 +1,6 @@
 # Reproduce the worked example · 27 December 2026
 
-[Page 10 of the Data Descriptor](https://fungallink.bio/sources/Scientific-Data-Manuscript.pdf#page=10) follows two chemical signals from the same gene family. You can check the result with Python 3.11 or later.
+[Page 10 of the Data Descriptor](https://fungallink.bio/sources/Scientific-Data-Manuscript.pdf#page=10) follows two chemical signals from the same gene-cluster family. You can check the result with Python 3.11 or later.
 
 1. Extract [FungalLink-review-tools.zip](FungalLink-review-tools.zip) into an empty folder.
 2. Save [data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip) and [evidence annotations 1.0.0](fungallink-evidence-annotations-v1.0.0.zip) beside the scripts. Leave these two downloads zipped.
