@@ -2,11 +2,11 @@
 
 Compare how well methods link fungal genes to measured products using the same inputs, candidate pools and supported answers. FungalLink provides curated relationships, ranking methods and saved results that you can inspect or reproduce.
 
-**[Read the current drafts and reproduce the results](review/2026-12-15/)** · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
+**[Research paper with supplements](https://fungallink.bio/sources/FungalLink-Research-Paper-with-Supplements.pdf)** · [Data Descriptor with supplement](https://fungallink.bio/sources/FungalLink-Data-Descriptor-with-Supplement.pdf)
 
-[Explore the interactive figures and evidence](https://fungallink-paper-explorer.vin-vomero-2210.chatgpt.site/)
+[Explore the results and evidence](https://fungallink.bio/) · [Test a new method](https://fungallink.bio/#test-method) · [Download data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0)
 
-By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 15 December 2026.
+By [Vin Vomero](https://orcid.org/0009-0005-1241-5849), Independent researcher. Updated 27 December 2026.
 
 ## What you can compare
 
@@ -22,15 +22,23 @@ All complete evaluations belong to one source-selected cohort and one conservati
 
 ## Current manuscripts and evidence
 
-Start with the [14 December Data Descriptor](review/2026-12-15/Scientific-Data-Manuscript.pdf), [supplement](review/2026-12-15/Scientific-Data-Supplementary-Methods.pdf) and [reviewer guide](review/2026-12-15/). The guide also links the 24 October research draft, methods, qualifications and the unchanged evidence archive. These are drafts. Cite the public release URL. A reserved DOI does not identify a published deposit.
+Both papers are drafts dated 27 December 2026. Neither has been peer reviewed. The research paper compares methods. The Data Descriptor explains how to run your own comparison on the same five gene-cluster families. Both use the same data and rankings.
 
-On 17 October, Vin Vomero personally reviewed and accepted qualified decisions for all 30 relationships and eleven evidence annotations. The website supplies the accepted annotation package separately from the frozen data release. Query identities, biological labels, target sets, readiness counts and reported scores are unchanged. AI-assisted evidence appraisal, automated checks and same-host reruns are disclosed; author acceptance is not independent specialist validation.
+On 17 October, Vin Vomero reviewed and accepted the AI-assisted assessments of all 30 relationships and eleven evidence annotations. A later workbook check found a sample discrepancy for pestalamide A (R08). The discrepancy remains unresolved. The benchmark retains the original assignment and scores. Independent specialist review remains open.
 
 The latest manuscript release **tagged in this repository** remains [preprint 1.0.2](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.2). Its [paper](manuscript/preprint-2026-10-11/Manuscript.pdf), [methods](manuscript/preprint-2026-10-11/Supplementary-Methods.pdf), [comparative results](manuscript/preprint-2026-10-11/Comparative-results.pdf) and editable sources remain available. The later drafts do not replace those release assets or data 1.0.0. The [13 October release addendum](RELEASE-ADDENDUM.md) records earlier verification and editorial corrections; its pending-review statement predates the author acceptance above.
 
 ## Download and reproduce
 
-[See the six cloud checks and their limits](review/). The December run used only anonymous public downloads on fresh Linux machines.
+### Check the worked example
+
+Extract the [review tools](https://fungallink.bio/sources/FungalLink-review-tools.zip) into an empty folder. Save [data 1.0.0](https://github.com/vinvomero/fungallink-benchmark/releases/download/v1.0.0/fungallink-data-v1.0.0.zip) and [evidence annotations 1.0.0](https://fungallink.bio/sources/fungallink-evidence-annotations-v1.0.0.zip) in that folder. Leave both data files zipped. Run `python -I -B check_example.py` there with Python 3.11 or later.
+
+Look for five valid outputs in `example-result.json`. For NRPS_66, the two supported targets occupy ranks 2–4 and 93–104. The tools README shows how to repeat the checks with one observation omitted at a time.
+
+The [15 December guide](review/2026-12-15/) links to the 24 October research draft and 14 December Data Descriptor. The [six cloud checks](review/) used anonymous downloads on fresh Linux machines on 15 December.
+
+### Reproduce the original data release
 
 Download `fungallink-data-v1.0.0.zip` from the [data release](https://github.com/vinvomero/fungallink-benchmark/releases/tag/v1.0.0). Extract it into a fresh directory and run the following commands there with Python 3.11 or later.
 
@@ -61,7 +69,7 @@ This command retrieves and verifies the files listed in `UPSTREAM-INPUTS.json` w
 
 ## Inspect the evidence
 
-Use the [30-row traceability index](data/manifests/relationship-traceability-v1.tsv) and [mapping guide](docs/release/mapping-traceability-v1.md) to follow a released relationship to its evidence and evaluated targets. The [readiness guide](docs/release/relationship-readiness-v1.md) separates biological support from usable method inputs. The [similarity dictionary](docs/release/similarity-independence-v1.md) describes the chemical, genomic and spectral comparisons. Read the accepted qualifications in the [reviewer package](review/2026-12-15/) alongside these base-release records.
+Use the [30-row traceability index](data/manifests/relationship-traceability-v1.tsv) and [mapping guide](docs/release/mapping-traceability-v1.md) to follow a released relationship to its evidence and evaluated targets. The [readiness guide](docs/release/relationship-readiness-v1.md) separates biological support from usable method inputs. The [similarity dictionary](docs/release/similarity-independence-v1.md) describes the chemical, genomic and spectral comparisons. Read the [evidence qualifications](https://fungallink.bio/sources/Evidence-Qualifications.pdf) alongside these records for the limits of each assignment and the December R08 update.
 
 Unknown associations are not negative labels. Supporting evidence does not necessarily establish an exact chemical structure. Family views do not create new biological query identities, and the 18 overlapping observation rosters are sensitivity checks rather than independent test sets. Chemical similarity is available for five supported structures. Model-training overlap remains incompletely known, and the fixed-tree comparison retains its composition-test failures and optimizer-recovery history.
 
